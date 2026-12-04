@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#EAF6FF">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 6'><rect width='9' height='6' fill='%23A51931'/><rect y='1' width='9' height='4' fill='%23F4F5F8'/><rect y='2' width='9' height='2' fill='%232D2A4A'/></svg>">
 <title>HT Family Thailand Trip</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800&display=swap">
@@ -49,6 +49,11 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15p
 h1,h2{font-family:var(--display);margin:0;text-wrap:balance;letter-spacing:.2px}
 h1{font-size:clamp(30px,8vw,44px);line-height:1.02;font-weight:700}
 h1 .flower{color:var(--gold);display:inline-block;transform:translateY(-3px)}
+.thflag{width:1.15em;height:.77em;vertical-align:-.02em;margin-left:.12em;border-radius:3px;box-shadow:0 0 0 1.5px var(--line),0 2px 0 var(--line)}
+.bunting{display:flex;justify-content:space-between;gap:4px;margin:-6px 0 2px;padding:0 2px;border-top:2px solid var(--muted);opacity:.9}
+.bunting svg{width:22px;height:15px;border-radius:0 0 3px 3px;flex:none;transform-origin:top center}
+.bunting svg:nth-child(odd){transform:rotate(-4deg)}.bunting svg:nth-child(even){transform:rotate(4deg)}
+@media (max-width:420px){.bunting svg:nth-child(n+11){display:none}}
 h2{font-size:20px;font-weight:600}
 .eyebrow{font-size:12px;text-transform:uppercase;letter-spacing:1.4px;font-weight:800;color:var(--accent)}
 .num{font-variant-numeric:tabular-nums}
@@ -218,6 +223,9 @@ tr.isPaid .item{text-decoration:line-through;text-decoration-color:var(--muted)}
 
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="thflag" viewBox="0 0 9 6">
+    <rect width="9" height="6" fill="#A51931"/><rect y="1" width="9" height="4" fill="#F4F5F8"/><rect y="2" width="9" height="2" fill="#2D2A4A"/>
+  </symbol>
   <symbol id="kitten" viewBox="0 0 120 120">
     <!-- original mascot: round robot buddy with antenna + tummy screen -->
     <line x1="60" y1="22" x2="60" y2="9" stroke="var(--fur)" stroke-width="4" stroke-linecap="round"/>
@@ -242,9 +250,10 @@ tr.isPaid .item{text-decoration:line-through;text-decoration-color:var(--muted)}
 <div class="sky" aria-hidden="true"><svg class="k-blue" style="left:4%;top:6%;--s:52px;--r:-12deg"><use href="#kitten"/></svg><svg class="k-baba" style="left:86%;top:4%;--s:44px;--r:10deg"><use href="#kitten"/></svg><svg class="k-mama" style="left:70%;top:18%;--s:36px;--r:-6deg"><use href="#kitten"/></svg><svg class="k-blue" style="left:8%;top:30%;--s:40px;--r:14deg"><use href="#kitten"/></svg><svg class="k-meimei" style="left:90%;top:36%;--s:56px;--r:-10deg"><use href="#kitten"/></svg><svg class="k-didi" style="left:2%;top:55%;--s:48px;--r:8deg"><use href="#kitten"/></svg><svg class="k-blue" style="left:80%;top:58%;--s:38px;--r:-14deg"><use href="#kitten"/></svg><svg class="k-baba" style="left:12%;top:78%;--s:44px;--r:12deg"><use href="#kitten"/></svg><svg class="k-mama" style="left:88%;top:82%;--s:50px;--r:-4deg"><use href="#kitten"/></svg><svg class="k-blue" style="left:46%;top:92%;--s:36px;--r:6deg"><use href="#kitten"/></svg><svg class="k-meimei" style="left:30%;top:14%;--s:30px;--r:18deg"><use href="#kitten"/></svg><svg class="k-didi" style="left:60%;top:44%;--s:32px;--r:-16deg"><use href="#kitten"/></svg><svg class="k-blue" style="left:40%;top:68%;--s:34px;--r:10deg"><use href="#kitten"/></svg><svg class="k-baba" style="left:94%;top:96%;--s:40px;--r:-8deg"><use href="#kitten"/></svg></div>
 <div class="wrap">
   <header>
+    <div class="bunting" aria-hidden="true"><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg><svg><use href="#thflag"/></svg></div>
     <span class="eyebrow">全家泰国游 · Family trip · Thailand</span>
     <div class="hero">
-      <h1>HT Family Thailand Trip <span class="flower" aria-hidden="true">★</span></h1>
+      <h1>HT Family Thailand Trip <svg class="thflag" role="img" aria-label="Thai flag"><use href="#thflag"/></svg></h1>
       <div class="kitties" aria-hidden="true">
         <svg class="kit k-baba"><use href="#kitten"/></svg>
         <svg class="kit k-mama"><use href="#kitten"/></svg>
